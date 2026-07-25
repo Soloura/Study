@@ -169,6 +169,19 @@ Claude
 * ~~Max 20x:  USD 200 / month~~
 * Max    :  USD 110 / month
 
+Cursor
+* Free : USD   0 / m
+* Monthly 
+  * Pro  : USD  20 / m; Entry-level plan with access to premium models, unlimited Tab completions, and more. Extended limits on Agent. Unlimited Tab completions. Background Agents. Maximum context windows.
+  * Pro+ : USD  60 / m; Get 3x more usage than Pro and unlock higher limits on Agent and premium models. Everything in Pro. 3x usage on OpenAI, Claude, and Gemini models. Higher Agent limits. Priority access to premium capacity.
+  * Ultra: USD 200 / m; Get maximum value with 20x usage limits and early access to advanced features. Everything in Pro+. 20x usage on OpenAI, Claude, and Gemini models. Priority access to new features. Highest throughput and limits.
+  * Teams: USD  40 / user / m; Everything on Individual, plus: Cloud agents with shared team context. Team-wide rules, skills, and automations. Security review agent. SAML/OIDC SSO + enforced team-level privacy mode. Team plugin marketplace. Usage analytics. Centralized team billing.
+* Annual (20% off)
+  * Pro  : USD  16 / m
+  * Pro+ : USD  48 / m
+  * Ultra: USD 160 / m
+  * Teams: USD  40 / user / m
+
 ---
 
 # [AI 로컬 구동 및 학습 인프라 핵심 아키텍처 요약]
@@ -353,6 +366,7 @@ Claude
 - ChatGPT Pricing, https://chatgpt.com/#pricing, 2026-07-24-Fri.
 - Gemini Pricing, https://one.google.com/ai, 2026-07-24-Fri.
 - Claude Pricing, https://claude.ai/upgrade, 2026-07-24-Fri.
+- Cursor Pricing, https://cursor.com/pricing, 2026-07-25-Sat.
 
 Gemma 4 로컬 구동 가이드 및 LM Studio 모델 저장소 (2025-12-10)
 vLLM 고성능 로컬 서빙 엔진 공식 깃허브 아키텍처 (2026-03-15)
