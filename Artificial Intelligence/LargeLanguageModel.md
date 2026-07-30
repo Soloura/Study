@@ -87,6 +87,7 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
 * [Qwen3.5-Max-Preview](https://qwen.ai/blog?id=qwen3.5-max-preview)
 * [Qwen3.6](https://github.com/QwenLM/Qwen3.6): the large language model series developed by Qwen team, Alibaba Group.
 * [Qwen3.6-35B-A3B](https://qwen.ai/blog?id=qwen3.6-35b-a3b): a fully open-source MoE model (35B total / 3B active), featuring: exceptional agentic coding capability competitive with much larger models strong multimodal perception and reasoning ability
+* [Qwen3.5 0.8B From Scratch](https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/16_qwen3.5)
 
 ### [DeepSeek](https://www.deepseek.com/en/)
 
@@ -367,6 +368,7 @@ Cursor
 - Gemini Pricing, https://one.google.com/ai, 2026-07-24-Fri.
 - Claude Pricing, https://claude.ai/upgrade, 2026-07-24-Fri.
 - Cursor Pricing, https://cursor.com/pricing, 2026-07-25-Sat.
+- Qwen3.5 0.8B From Scratch, https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/16_qwen3.5, 2026-07-30-Thu.
 
 Gemma 4 로컬 구동 가이드 및 LM Studio 모델 저장소 (2025-12-10)
 vLLM 고성능 로컬 서빙 엔진 공식 깃허브 아키텍처 (2026-03-15)
