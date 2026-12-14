@@ -102,14 +102,20 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
   * GPT-5 (2025-08-07)
   * GPT-5.4 (2025-03-05)
   * GPT-5.3-Codex (2026-02-05)
+  * GPT-6.2 Astra (2026-11-17)
+  * GPT-6.2 Sol (2026-11-17)
 * Google DeepMind
   * Gemma 3 270M (2025-08-14)
   * Gemma 4 (2026-04-02)
+    * Carbon (2026-10-28 / 2026-11-10)
+    * Hydrogen (2026-11-12)
+    * Neon (2026-11-18)
 * Anthropic
   * Claude Haiku 4.5 (2025-10-15)
   * Claude Opus 4.6 (2026-02-05)
   * Claude Sonnet 4.6 (2026-02-17)
-  * Cluade Opus 4.7 (2026-04-16)
+  * Claude Opus 4.7 (2026-04-16)
+  * Claude Fable 5.2 (2026-11-09) 
 * Meta
   * Llama 4
 * Mistral AI
@@ -120,10 +126,13 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
   * Qwen3.5 (2026-02-16)
   * Qwen3.6-Plus (2026-04-02)
   * Qwne3.6-35B-A3B (2026-04-15)
+  * Qwen3.8-Max (2026-08-03)
 * DeekSeek
   * DeepSeek V3 (2024-12-26)
   * DeekSeek R1 (2025-01-20)
   * DeepSeek V3.1 (2025-08-21)
+* xAI SpaceXSI
+  * Grok 4.20 (2026-03-10) 
  
 ---
 
