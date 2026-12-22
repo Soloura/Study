@@ -193,6 +193,114 @@ description: Review software changes for correctness, security, and maintainabil
 
 [The Agent Skills specification requires a SKILL.md file containing YAML frontmatter with at least name and description. Scripts, references, and assets are optional.](https://agentskills.io/specification)
 
+### II.ii.E. Execution and Orchestration
+
+|Component|Definition|
+|:--------|:---------|
+|Agent Runtime|Manages the execution lifecycle of an agent.|
+|Agent Loop|Repeatedly performs inference, actions, and observations until a stopping condition.|
+|Orchestrator|Coordinates tasks, agents, dependencies, and execution order.|
+|Model Router|Selects a model based on task requirements, capability, cost, or latency.|
+|Scheduler|Starts tasks according to time-based or event-based conditions.|
+|Task Queue|Stores pending work for execution.|
+|Worker|Executes assigned tasks.|
+|Handoff|Transfers task responsibility or relevant context to another agent.|
+|Parallel Execution|Executes independent tasks concurrently.|
+|Sandbox|Restricts the resources an executing agent or process can access.|
+
+Common Orchestration Patterns
+* Single Agent: One agent manages the complete task.
+  * Request > Agent
+* Sequential: Each stage consumes the preceding result.
+  * Agent 1 > Agent 2 > Agent 3
+* Parallel: Independent tasks execute concurrently.
+  * Task Split > A1 & A2 & A3 > Aggregate
+* Supervisor: A coordinator dynamically delegates tasks.
+  * Orchestrator > A1 & A2
+
+### II.ii.F. Security and Control
+
+### II.ii.G. Evaluation and Observability
+
+## II.iii. Directory Structure and Configuration
+
+### II.iii.A. Configuration Scope
+
+### II.iii.B. Native Codex — User-Level Configuration
+
+### II.iii.C. Native Codex — Project-Level Configuration
+
+### II.iii.D. Cross-Vendor Configuration
+
+|Component|Codex|Claude Code|Gemini CLI|
+|:-------:|:---:|:---------:|:--------:|
+|Global Instructions|~/.codex/AGENTS.md|~/.claude/CLAUDE.md|~/.gemini/GEMINI.md|
+|Project Instructions|AGENTS.md|CLAUDE.md or AGENTS.md|GEMINI.md|
+|Global Configuration|~/.codex/config.toml|~/.claude/settings.json|~/.gemini/settings.json|
+|Project Configuration|.codex/config.toml|.claude/settings.json|.gemini/settings.json|
+|Project Skills|.agents/skills/|.claude/skills/|.agents/skills/ or .gemini/skills/|
+|Skill Format|SKILL.md|SKILL.md|SKILL.md|
+|MCP Integration|Supported|Supported|Supported|
+|Hooks|Supported|Supported|Supported|
+
+### II.iii.E. Custom Agent Application Structure
+
+## II.iv. AGENTS.md Design
+
+### II.iv.A. Definition
+
+### II.iv.B. Comparison with Related Files
+
+### II.iv.C. Instruction Scope and Precedence
+
+### II.iv.D. Recommended Sections
+
+### II.iv.E. Global AGENTS.md Template
+
+### II.iv.F. Project AGENTS.md Template
+
+### II.iv.G. Best Practices and Anti-Patterns
+
+### II.v. Implementation Levels
+
+### II.vi. Summary and Cheat Sheet
+
+|Engineering Discipline|Fundamental Question|Primary Components|
+|:---------------------|:-------------------|:-----------------|
+|Prompt Engineering|What should the model do?|Prompts, templates|
+|Instruction Engineering|What rules should the agent follow?|AGENTS.md, policies|
+|Context Engineering|What information should the model receive?|Retrieval, compaction|
+|Memory Engineering|What should the system retain?|Memory, state, storage|
+|Skill Engineering|How should recurring tasks be performed?|SKILL.md, references|
+|Tool Engineering|What can the agent execute?|Functions, APIs, MCP|
+|Workflow Engineering|In what order should tasks proceed?|Workflows, dependencies|
+|Orchestration Engineering|Who or what should perform each task?|Routing, delegation|
+|Harness Engineering|How should agent execution be supported and controlled?|Runtime, tools, context, permissions, feedback|
+|Evaluation Engineering|How should agent performance be measured?|Evals, benchmarks|
+|Agentic Engineering|How can an effective agent system be designed and operated?|Integration of the above disciplines|
+
+These disciplines overlap and do not constitute a universally standardized taxonomy.
+
+### II.vi.A. Key Distinctions
+
+|Concept|Key Responsibility|
+|:-----:|:----------------:|
+|Model|Intelligence|
+|Agent|Goal-directed behavior|
+|Harness|Execution and control|
+|AGENTS.md|Operational guidance|
+|Skill|Procedural knowledge|
+|Tool|Executable capability|
+|MCP|External connectivity|
+|Context|Information available now|
+|Memory|Information retained for later|
+|Thread|Logical continuity|
+|Session|Interaction or execution continuity|
+|State|Current system condition|
+|Checkpoint|Recoverability|
+|Workflow|Execution procedure|
+|Evaluation|Quality measurement|
+
 ---
 
 ### Reference
@@ -216,3 +324,14 @@ description: Review software changes for correctness, security, and maintainabil
 - OpenAI Codex App Server: Thread and Turn Management, https://developers.openai.com/codex/app-server, 2026-12-22-Tue.
 - Anthropic How Claude Remembers Your Project, https://code.claude.com/docs/en/memory, 2026-12-22-Tue.
 - https://developers.openai.com/blog/codex-as-a-platform?site_locale=en, 2026-12-22-Tue.
+- Agent Skills Official Website, https://agentskills.io/, 2026-12-22-Tue.
+- Agent Skills Format Specification, https://agentskills.io/specification, 2026-12-22-Tue.
+- OpenAI Build Skills, https://developers.openai.com/codex/skills, 2026-12-22-Tue.
+- OpenAI Public Skills Repository, https://github.com/openai/skills, 2026-12-22-Tue.
+- Anthropic Extend Claude with Skills, https://code.claude.com/docs/en/skills, 2026-12-22-Tue.
+- Google Gemini CLI Agent Skills, https://geminicli.com/docs/cli/skills/, 2026-12-22-Tue.
+- OpenAI Function Calling, https://developers.openai.com/api/docs/guides/function-calling, 2026-12-22-Tue.
+- Model Context Protocol Official Website, https://modelcontextprotocol.io/, 2026-12-22-Tue.
+- MCP Architecture Overview, https://modelcontextprotocol.io/docs/learn/architecture, 2026-12-22-Tue.
+- MCP Specification, https://modelcontextprotocol.io/specification/, 2026-12-22-Tue.
+- MCP Open-Source Repository, https://github.com/modelcontextprotocol, 2026-12-22-Tue.
