@@ -115,7 +115,9 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
   * Claude Opus 4.6 (2026-02-05)
   * Claude Sonnet 4.6 (2026-02-17)
   * Claude Opus 4.7 (2026-04-16)
-  * Claude Fable 5.2 (2026-11-09) 
+  * Claude Fable 5.2 (2026-11-09)
+  * Claude Opus 5.6 (2026-12-21)
+  * Claude Sonnet 5.6 (2026-12-21)
 * Meta
   * Llama 4
 * Mistral AI
@@ -295,8 +297,6 @@ Cursor
   * 양자화 버전 구동 시: 단 1장의 RTX 4090(24GB) 단독 탑재 PC 환경에서도 원활하고 기민하게 초고속 서빙 가능
 * **풀 트레이닝 예상 리소스**: GPU 수십 대 미만의 소규모 대학 연구실, 일반 중소기업 태스크포스(TF) 팀에서도 예산 범위 내 자체 Full Fine-tuning 시도 가능
 
-
-
 ---
 
 ### Reference
@@ -378,6 +378,7 @@ Cursor
 - Claude Pricing, https://claude.ai/upgrade, 2026-07-24-Fri.
 - Cursor Pricing, https://cursor.com/pricing, 2026-07-25-Sat.
 - Qwen3.5 0.8B From Scratch, https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/16_qwen3.5, 2026-07-30-Thu.
+- Claude Opus 5.6 Claude Sonnet 5.6, https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6, 2026-12-23-Wed.
 
 Gemma 4 로컬 구동 가이드 및 LM Studio 모델 저장소 (2025-12-10)
 vLLM 고성능 로컬 서빙 엔진 공식 깃허브 아키텍처 (2026-03-15)
