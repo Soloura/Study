@@ -107,9 +107,11 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
 * Google DeepMind
   * Gemma 3 270M (2025-08-14)
   * Gemma 4 (2026-04-02)
-    * Carbon (2026-10-28 / 2026-11-10)
-    * Hydrogen (2026-11-12)
-    * Neon (2026-11-18)
+  * [Gemini 4 Argon (2026-10-13)](https://deepmind.google/models/model-cards/gemini-4-argon/)
+  * [Gemini 4 Carbon (2026-10-28|2026-11-10)](https://deepmind.google/models/model-cards/gemini-4-carbon/)
+  * [Gemini 4 Hydrogen (2026-11-12)](https://deepmind.google/models/model-cards/gemini-4-hydrogen/)
+  * [Gemini 4 Neon (2026-11-18)](https://deepmind.google/models/model-cards/gemini-4-neon/)
+  * [Gemini Helium (2026-12-18)](https://deepmind.google/models/model-cards/gemini-helium/)
 * Anthropic
   * Claude Haiku 4.5 (2025-10-15)
   * Claude Opus 4.6 (2026-02-05)
@@ -420,6 +422,11 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
 - Anthropic Claude Fable 5.2 Overview, https://platform.claude.com/docs/en/models/fable-5-2/overview, 2026-12-24-Thu.
 - Anthropic Claude Sonnet 5.6 Overview, https://platform.claude.com/docs/en/models/sonnet-5-6/overview, 2026-12-24-Thu.
 - Anthropic Claude Haiku 5.5 Overview, https://platform.claude.com/docs/en/models/haiku-5-5/overview, 2026-12-24-Thu.
+- Gemini 4 Carbon, https://deepmind.google/models/model-cards/gemini-4-carbon/, 2026-12-24-Thu.
+- Gemini 4 Argon, https://deepmind.google/models/model-cards/gemini-4-argon/, 2026-12-24-Thu.
+- Gemini 4 Neon, https://deepmind.google/models/model-cards/gemini-4-neon/, 2026-12-24-Thu.
+- Gemini 4 Hydrogen, https://deepmind.google/models/model-cards/gemini-4-hydrogen/, 2026-12-24-Thu.
+- Gemini Helium, https://deepmind.google/models/model-cards/gemini-helium/, 2026-12-24-Thu.
 
 <!--
 Gemma 4 로컬 구동 가이드 및 LM Studio 모델 저장소 (2025-12-10)
