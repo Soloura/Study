@@ -115,9 +115,11 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
   * Claude Opus 4.6 (2026-02-05)
   * Claude Sonnet 4.6 (2026-02-17)
   * Claude Opus 4.7 (2026-04-16)
-  * Claude Fable 5.2 (2026-11-09)
-  * Claude Opus 5.6 (2026-12-21)
-  * Claude Sonnet 5.6 (2026-12-21)
+  * [Claude Opus 5.5 (2026-09-22)](https://www.anthropic.com/claude-opus-5-5)
+  * [Claude Haiku 5.5 (2026-10-07)](https://platform.claude.com/docs/en/models/haiku-5-5/overview)
+  * [Claude Fable 5.2 (2026-11-09)](https://platform.claude.com/docs/en/models/fable-5-2/overview)
+  * [Claude Opus 5.6 (2026-12-21)](https://platform.claude.com/docs/en/models/opus-5-6/overview)
+  * [Claude Sonnet 5.6 (2026-12-21)](https://platform.claude.com/docs/en/models/sonnet-5-6/overview)
 * Meta
   * Llama 4
 * Mistral AI
@@ -413,6 +415,11 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
 - OpenAI ChatGPT Pricing, https://chatgpt.com/ko-KR/pricing/, 2026-12-24-Thu.
 - Google AI Plans, https://one.google.com/about/google-ai-plans/, 2026-12-24-Thu.
 - Anthropic Claude Pricing, https://claude.com/ko/pricing, 2026-12-24-Thu.
+- Anthropic Claude Opus 5.5, https://www.anthropic.com/claude-opus-5-5, 2026-12-24-Thu.
+- Anthropic Claude Opus 5.6 Overview, https://platform.claude.com/docs/en/models/opus-5-6/overview, 2026-12-24-Thu.
+- Anthropic Claude Fable 5.2 Overview, https://platform.claude.com/docs/en/models/fable-5-2/overview, 2026-12-24-Thu.
+- Anthropic Claude Sonnet 5.6 Overview, https://platform.claude.com/docs/en/models/sonnet-5-6/overview, 2026-12-24-Thu.
+- Anthropic Claude Haiku 5.5 Overview, https://platform.claude.com/docs/en/models/haiku-5-5/overview, 2026-12-24-Thu.
 
 <!--
 Gemma 4 로컬 구동 가이드 및 LM Studio 모델 저장소 (2025-12-10)
