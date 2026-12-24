@@ -1,4 +1,4 @@
-# [Large Language Model (LLM)](https://en.wikipedia.org/wiki/Large_language_model)
+# I. [Large Language Model (LLM)](https://en.wikipedia.org/wiki/Large_language_model)
 
 A large language model (LLM) is a type of language model notable for its ability to achieve general-purpose language understanding and generation. LLMs acquire these ability by using massive amounts of data to leran billions of parameters during training and consuming large computational resources during their training and operation. LLMs are artificial neural networks (mainly transformers) and are (pre-)trained using self-supervised leraning and semi-supervised learning.
 
@@ -48,51 +48,69 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
 
 ---
 
-## Model
+## I.i. Model
 
-### OpenAI
+### I.i.A. OpenAI | GPT
 
+<!--
 * [GPT-2 1.5B](https://openai.com/index/gpt-2-1-5b-release/)
 * [GPT-4o mini](https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/)
 * [GPT-5.4](https://openai.com/index/introducing-gpt-5-4/)
 * [GPT-5.3-Codex](https://openai.com/index/introducing-gpt-5-3-codex/)
+-->
 
-### Google [Gemma](https://deepmind.google/models/gemma/)
+### I.i.B. Google | Gemini | [Gemma](https://deepmind.google/models/gemma/)
 
+<!--
 * [Gemma 3](https://ai.google.dev/gemma/docs/core): Provided with open weights and permit responsible commercial use, allowing you to tune and deploy them in your own projects and applications. Image and text input: Multimodal capabilities let you input images and textto understand and analyze visual data. 128K token context: Significantly large input context for analyzing more data and solving more complex problems. Function calling: Build natural language interfaces for working with programming interfaces. Wide language support: Work in your language or expand your AI application's language capabilities with support for over 140 languages. Developer friendly model sizes: Choose a model size (270M, 1B, 4B, 12B, 27B) and precision level that works best for your task and compute resources.
 * [Gemma 4](https://deepmind.google/models/gemma/gemma-4/): Gemma 4 model family spans three distinct architectures tailored for specific hardware requirements: Small Sizes: 2B and 4B effective parameter models built for ultra-mobile, edge, and browser deployment (e.g., Pixel, Chrome). Dense: A powerful 31B parameter dense model that bridges the gap between server-grade performance and local execution. Mixture-of-Experts: A highly efficient 26B MoE model designed for high-throughput, advanced reasoning.
+-->
 
-### Anthropic Claude [Haiku](https://www.anthropic.com/claude/haiku) [Sonnet](https://www.anthropic.com/claude/sonnet) [Opus](https://www.anthropic.com/claude/opus)
+### I.i.C. Anthropic | Claude
+
+<!--
+ [Haiku](https://www.anthropic.com/claude/haiku) | [Sonnet](https://www.anthropic.com/claude/sonnet) | [Opus](https://www.anthropic.com/claude/opus)
 
 * [Claude Haiku 4.5](https://www.anthropic.com/news/claude-haiku-4-5)
 * [Claude Sonnet 4.6](https://www.anthropic.com/news/claude-sonnet-4-6)
 * [Claude Opus 4.6](https://www.anthropic.com/news/claude-opus-4-6)
 * [Claude Opus 4.7](https://www.anthropic.com/news/claude-opus-4-7)
+-->
 
-### Meta [Llama Models](https://www.llama.com/docs/model-cards-and-prompt-formats/)
+### I.i.D. Meta | [Llama](https://dev.meta.ai/llama)
+
+<!--
+[Llama Models](https://www.llama.com/docs/model-cards-and-prompt-formats/)
 
 * [Llama 4](https://www.llama.com/docs/model-cards-and-prompt-formats/llama4/): Optimized for multimodal understanding, multilingual tasks, coding, tool-calling, and powering agentic systems. The models have a knowledge cutoff of August 2024. Input: Text + up to 5 iamges. Output: Text-only. Arabic, English, French, German, Hindi, Indonesian, Italian, Portuguese, Spanish, Tagalog, Thai, and Vietnames. Image understanding is English-only. Active parameters: 17B.
   * Llama 4 Scout: Number of Experts: 16. Total parameters across active and inactive experts: 109B. Can run on a single GPU: Yes. Maximum Context Length: 10M tokens.
   * Llama 4 Maverick: Number of Experts 128. Total parameters across active and inactive experts: 400B. Can run on a single GPU: No. Maxium Context Length: 1M tokens.
+-->
 
-### Mistral [Modles](https://mistral.ai/models)
+### I.i.E. Mistral [Models](https://mistral.ai/models)
 
+<!--
 * [Mistral 3](https://mistral.ai/news/mistral-3)
 * [Mistral OCR 3](https://mistral.ai/news/mistral-ocr-3)
 * [Mistral Small 4](https://mistral.ai/news/mistral-small-4): Apache 2.0 license. Mixture of Experts (MoE): 128 experts, with 4 active per token, enabling efficient scaling and specialization. 119B total parameters, with 6B active parameters per token (8B including embedding and output layers). 256k context window, supporting long-form interactions and document analysis. Configurable reasoning effort: Toggle between fast, low-latency responses and deep, reasoning-intensive outputs. Native multimodality: Accepts both text and image inputs, unlocking use cases from document parsing to visual analysis. Minimum infrastructure: 4x NVIDIA HGX H100, 2x NVIDIA HGX H200, or 1x NVIDIA DGX B200. Recommended setup: 4x NVIDIA HGX H100, 4x NVIDIA HGX H200, or 2x NVIDIA DGX B200 for optimal performance.
+-->
 
-### Alibaba [Qwen Models](https://qwen.ai/research)
+### I.i.F. Alibaba | [Qwen](https://qwen.ai/research)
 
+<!--
 * [Qwen3.5](https://qwen.ai/blog?id=qwen3.5)
 * [Qwen3.5-Max-Preview](https://qwen.ai/blog?id=qwen3.5-max-preview)
 * [Qwen3.6](https://github.com/QwenLM/Qwen3.6): the large language model series developed by Qwen team, Alibaba Group.
 * [Qwen3.6-35B-A3B](https://qwen.ai/blog?id=qwen3.6-35b-a3b): a fully open-source MoE model (35B total / 3B active), featuring: exceptional agentic coding capability competitive with much larger models strong multimodal perception and reasoning ability
 * [Qwen3.5 0.8B From Scratch](https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/16_qwen3.5)
+-->
 
-### [DeepSeek](https://www.deepseek.com/en/)
+### I.i.G. [DeepSeek](https://www.deepseek.com/en/)
 
+<!--
 * [DeepSeek V3](https://github.com/deepseek-ai/DeepSeek-V3)
 * [DeepSeek R1](https://github.com/deepseek-ai/DeepSeek-R1)
+-->
 
 ---
 
@@ -105,18 +123,21 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
   * GPT-6.2 Astra (2026-11-17)
   * GPT-6.2 Sol (2026-11-17)
 * Google DeepMind
-  * Gemma 3 270M (2025-08-14)
-  * Gemma 4 (2026-04-02)
+  * [Gemma 3 (2025-08-14)](https://deepmind.google/models/gemma/gemma-3/)
+    * 270M, 1B, 4B, 12B, 27B
+  * [Gemma 4 (2026-04-02)](https://deepmind.google/models/gemma/gemma-4/)
+    * E2B and E4B
+    * 12B, 26B, 31B
   * [Gemini 4 Argon (2026-10-13)](https://deepmind.google/models/model-cards/gemini-4-argon/)
   * [Gemini 4 Carbon (2026-10-28|2026-11-10)](https://deepmind.google/models/model-cards/gemini-4-carbon/)
   * [Gemini 4 Hydrogen (2026-11-12)](https://deepmind.google/models/model-cards/gemini-4-hydrogen/)
   * [Gemini 4 Neon (2026-11-18)](https://deepmind.google/models/model-cards/gemini-4-neon/)
   * [Gemini Helium (2026-12-18)](https://deepmind.google/models/model-cards/gemini-helium/)
 * Anthropic
-  * Claude Haiku 4.5 (2025-10-15)
-  * Claude Opus 4.6 (2026-02-05)
-  * Claude Sonnet 4.6 (2026-02-17)
-  * Claude Opus 4.7 (2026-04-16)
+  * [Claude Haiku 4.5 (2025-10-15)](https://www.anthropic.com/news/claude-haiku-4-5)
+  * [Claude Opus 4.6 (2026-02-05)](https://www.anthropic.com/news/claude-opus-4-6)
+  * [Claude Sonnet 4.6 (2026-02-17)](https://www.anthropic.com/news/claude-sonnet-4-6)
+  * [Claude Opus 4.7 (2026-04-16)](https://www.anthropic.com/news/claude-opus-4-7)
   * [Claude Opus 5.5 (2026-09-22)](https://www.anthropic.com/claude-opus-5-5)
   * [Claude Haiku 5.5 (2026-10-07)](https://platform.claude.com/docs/en/models/haiku-5-5/overview)
   * [Claude Fable 5.2 (2026-11-09)](https://platform.claude.com/docs/en/models/fable-5-2/overview)
@@ -132,13 +153,18 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
   * Qwen3.5 (2026-02-16)
   * Qwen3.6-Plus (2026-04-02)
   * Qwne3.6-35B-A3B (2026-04-15)
-  * Qwen3.8-Max (2026-08-03)
+  * [Qwen3.8-Max (2026-08-03)](https://qwen.ai/blog?id=qwen3.8)
+  * [Qwen3.8-Flash-Next (2026-08-26)](https://qwen.ai/blog?id=qwen3.8-flash-next)
+  * [Qwen4-Max (2026-11-16)](https://qwen.ai/blog?id=qwen4-max)
 * DeekSeek
   * DeepSeek V3 (2024-12-26)
   * DeekSeek R1 (2025-01-20)
   * DeepSeek V3.1 (2025-08-21)
-* xAI SpaceXSI
-  * Grok 4.20 (2026-03-10) 
+* xAI
+  * Grok 4.20 (2026-03-10)
+  * [Grok 4.6 (2026-08-12)](https://cursor.com/blog/grok-4-6)
+* SpaceXSI
+  * [Grok 4.7 (2026-09-21)](https://spacexsi.com/news/grok-4-7)
  
 ---
 
@@ -149,23 +175,49 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
 
 ---
 
-### Coding Agent & Agentic Coding
+## I.ii. Coding Agent & Agentic Coding
 
-* [Cursor](https://cursor.com/agents): Cursor is an AI editor and coding agent. Use it to understand your codebase, plan and build features, fix bugs, review changes, and work with the tools you already use.
-* [Amazon Q Developer](https://aws.amazon.com/q/): Amazon Q Developer is the most capable generative AI-powered assistant for building, operating, and transforming software, with advanced capabilities for managing data and AI/ML.
-* [Kiro](https://kiro.dev/): Kiro is an agentic IDE that helps you do your best work with features such as specs, steering, and hooks.
-* [Codex](https://openai.com/ko-KR/codex/): A coding agent that helps you build and ship with AI—powered by ChatGPT.
-* [Claude Code](https://claude.com/product/claude-code): Claude Code is an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools. Available in your terminal, IDE, desktop app, and browser.
+### I.ii.A. OpenAI [Codex](https://openai.com/codex/)
+
+A coding agent that helps you build and ship with AI—powered by ChatGPT.
+
+### I.ii.B. Anthropic [Claude Code](https://claude.com/product/claude-code)
+
+Claude Code is an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools. Available in your terminal, IDE, desktop app, and browser.
+
+### I.ii.C. xAI [Cursor](https://cursor.com/agents)
+
+Cursor is an AI editor and coding agent. Use it to understand your codebase, plan and build features, fix bugs, review changes, and work with the tools you already use.
+
+### I.ii.D. AWS [Amazon Q Developer](https://aws.amazon.com/q/)
+
+Amazon Q Developer is the most capable generative AI-powered assistant for building, operating, and transforming software, with advanced capabilities for managing data and AI/ML.
+
+### I.ii.E. AWS [Kiro](https://kiro.dev/)
+
+Kiro is an agentic IDE that helps you do your best work with features such as specs, steering, and hooks.
+
+### I.ii.F. SpaceXAI [Grok Build](https://grok.com/product/build)
+
+Designed for teams and agents to build software together. Plan in shared projects, scale with cloud agents, and ship securely to production.
+
+### I.ii.G. Google [Antigravity](https://antigravity.google/)
+
+The agent-first platform for how you build and work
+
+### I.ii.H. GitHub [Copilot](https://github.com/features/copilot)
+
+Move from a single task to a project spanning repositories without losing context. Bring in the tools you use, automate recurring work, and decide what ships.
 
 ---
 
-### Pricing
+## I.iii. Pricing
 
-#### SUNO
+### I.iii.A. SUNO
 
 * Pro KRW12,000/15,000 USD8/10
 
-#### [OpenAI ChatGPT Pricing](https://chatgpt.com/pricing/)
+### I.iii.B. [OpenAI ChatGPT Pricing](https://chatgpt.com/pricing/)
 
 <!--
 * Free:  KRW       0 / month ; Intelligence for everyday tasks
@@ -182,7 +234,7 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
   * Pro 200 KRW 299,000/Month
   * Pro 500 KRW 790,000/Month
 
-#### [Google AI Plan](https://one.google.com/intl/en_us/about/google-ai-plans/)
+### I.iii.C. [Google AI Plan](https://one.google.com/intl/en_us/about/google-ai-plans/)
 
 <!--
 * Plus : KRW   7,500 / month
@@ -195,7 +247,7 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
 * Ultra 5x  USD  99.99/mo | KRW 119,000/Month +  20TB Storage
 * Ultra 20x USD 199.99/mo | KRW 300,000/Month +  30TB Storage
 
-#### [Anthropic Claude](https://claude.com/ko/pricing)
+### I.iii.D. [Anthropic Claude](https://claude.com/ko/pricing)
 
 <!--
 * Free   :  USD   0 / month ; Free for everyone
@@ -213,7 +265,7 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
 * Max   USD 110/Month
 * Ultra USD 220/Month
 
-#### Cursor
+### I.iii.E. Cursor
 
 * Free : USD   0 / m
 * Monthly 
@@ -427,6 +479,22 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
 - Gemini 4 Neon, https://deepmind.google/models/model-cards/gemini-4-neon/, 2026-12-24-Thu.
 - Gemini 4 Hydrogen, https://deepmind.google/models/model-cards/gemini-4-hydrogen/, 2026-12-24-Thu.
 - Gemini Helium, https://deepmind.google/models/model-cards/gemini-helium/, 2026-12-24-Thu.
+- Claude Opus 4.7, https://www.anthropic.com/news/claude-opus-4-7, 2026-12-24-Thu.
+- Claude Sonnet 4.6, https://www.anthropic.com/news/claude-sonnet-4-6, 2026-12-24-Thu.
+- Claude Opus 4.6, https://www.anthropic.com/news/claude-opus-4-6, 2026-12-24-Thu.
+- Claude Haiku 4.5, https://www.anthropic.com/news/claude-haiku-4-5, 2026-12-24-Thu.
+- Gemma 4, https://deepmind.google/models/gemma/gemma-4/, 2026-12-24-Thu.
+- Gemma 3, https://deepmind.google/models/gemma/gemma-3/, 2026-12-24-Thu.
+- Qwen4-Max, https://qwen.ai/blog?id=qwen4-max, 2026-12-24-Thu.
+- Qwen3.8-Max, https://qwen.ai/blog?id=qwen3.8, 2026-12-24-Thu.
+- Qwen3.8-Flash-Next, https://qwen.ai/blog?id=qwen3.8-flash-next, 2026-12-24-Thu.
+- Grok 4.7, https://spacexsi.com/news/grok-4-7, 2027-12-24-Thu.
+- Grok 4.6, https://cursor.com/blog/grok-4-6, 2026-12-24-Thu.
+- Grok Build, https://grok.com/product/build, 2026-12-24-Thu.
+- Codex, https://openai.com/codex/, 2026-12-24-Thu.
+- Llama, https://dev.meta.ai/llama, 2026-12-24-Thu.
+- Google Antigravity, https://antigravity.google/, 2026-12-24-Thu.
+- GitHub Copilot, https://github.com/features/copilot, 2026-12-24-Thu.
 
 <!--
 Gemma 4 로컬 구동 가이드 및 LM Studio 모델 저장소 (2025-12-10)
