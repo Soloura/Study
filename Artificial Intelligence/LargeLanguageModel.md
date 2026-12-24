@@ -157,21 +157,43 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
 
 ### Pricing
 
-SUNO
+#### SUNO
+
 * Pro KRW12,000/15,000 USD8/10
 
-GPT
+#### [OpenAI ChatGPT Pricing](https://chatgpt.com/pricing/)
+
+<!--
 * Free:  KRW       0 / month ; Intelligence for everyday tasks
 * Go  :  KRW  13,000 / month ; Keep chatting with expanded access
 * Plus:  KRW  29,000 / month ; Do more with advanced intelligence
 * Pro :  KRW 159,000 / month ; Maimize your productivity
+-->
 
-Google AI
+* Individual
+  * Free    KRW       0/Month
+  * Go      KRW  13,000/Month
+  * Plus    KRW  29,000/Month
+  * Pro 100 KRW 159,000/Month
+  * Pro 200 KRW 299,000/Month
+  * Pro 500 KRW 790,000/Month
+
+#### [Google AI Plan](https://one.google.com/intl/en_us/about/google-ai-plans/)
+
+<!--
 * Plus : KRW   7,500 / month
 * Pro  : KRW  29,000 / month
 * Ultra: KRW 119,000 / month
+-->
 
-Claude
+* Plus      USD   4.99/mo | KRW   7,500/Month + 400GB Storage
+* Pro       USD  19.99/mo | KRW  29,000/Month +   5TB Storage
+* Ultra 5x  USD  99.99/mo | KRW 119,000/Month +  20TB Storage
+* Ultra 20x USD 199.99/mo | KRW 300,000/Month +  30TB Storage
+
+#### [Anthropic Claude](https://claude.com/ko/pricing)
+
+<!--
 * Free   :  USD   0 / month ; Free for everyone
 * ~~Pro    :  USD  17 / month ; with annual subscription discount USD200 billed up front~~
 * Pro    :  USD  19 / month ;(17% off - year)
@@ -180,8 +202,15 @@ Claude
 * ~~Max 5x :  USD 100 / month~~
 * ~~Max 20x:  USD 200 / month~~
 * Max    :  USD 110 / month
+-->
 
-Cursor
+* Free  USD   0
+* Pro   USD  22/Month | 220/Year (18.34/Month*12)
+* Max   USD 110/Month
+* Ultra USD 220/Month
+
+#### Cursor
+
 * Free : USD   0 / m
 * Monthly 
   * Pro  : USD  20 / m; Entry-level plan with access to premium models, unlimited Tab completions, and more. Extended limits on Agent. Unlimited Tab completions. Background Agents. Maximum context windows.
@@ -196,6 +225,7 @@ Cursor
 
 ---
 
+<!--
 # [AI 로컬 구동 및 학습 인프라 핵심 아키텍처 요약]
 
 ## 1. 인퍼런스(구동) VRAM 소모 메커니즘
@@ -296,6 +326,7 @@ Cursor
   * 원본 FP16 기준: 약 40GB ~ 60GB VRAM 요구 (엔터프라이즈 단일 카드 RTX 6000 Ada 48GB 1장 혹은 RTX 4090 2~3장 분산)
   * 양자화 버전 구동 시: 단 1장의 RTX 4090(24GB) 단독 탑재 PC 환경에서도 원활하고 기민하게 초고속 서빙 가능
 * **풀 트레이닝 예상 리소스**: GPU 수십 대 미만의 소규모 대학 연구실, 일반 중소기업 태스크포스(TF) 팀에서도 예산 범위 내 자체 Full Fine-tuning 시도 가능
+-->
 
 ---
 
@@ -379,7 +410,11 @@ Cursor
 - Cursor Pricing, https://cursor.com/pricing, 2026-07-25-Sat.
 - Qwen3.5 0.8B From Scratch, https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/16_qwen3.5, 2026-07-30-Thu.
 - Claude Opus 5.6 Claude Sonnet 5.6, https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6, 2026-12-23-Wed.
+- OpenAI ChatGPT Pricing, https://chatgpt.com/ko-KR/pricing/, 2026-12-24-Thu.
+- Google AI Plans, https://one.google.com/about/google-ai-plans/, 2026-12-24-Thu.
+- Anthropic Claude Pricing, https://claude.com/ko/pricing, 2026-12-24-Thu.
 
+<!--
 Gemma 4 로컬 구동 가이드 및 LM Studio 모델 저장소 (2025-12-10)
 vLLM 고성능 로컬 서빙 엔진 공식 깃허브 아키텍처 (2026-03-15)
 TGI (Text Generation Inference) 분산 대규모 서빙 문서 (2026-02-20)
@@ -391,3 +426,4 @@ arXiv - DeepSeek-V3 기술 리포트: MLA 및 가성비 MoE 훈련 스펙 상세
 Google AI for Developers - Gemma 4 핵심 오픈소스 라인업 공식 오버뷰 및 요구 메모리 (2026-07-08)
 NVIDIA NeMo Framework - DeepSeek V3 파인튜닝 레시피 및 가속화 명세 (2026-01-13)
 OpenAI API Docs - 최신 플래그십 GPT-5.4 릴리즈 사양 및 컨텍스트 가격 명세 (2026-03-17)
+-->
