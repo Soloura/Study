@@ -38,7 +38,7 @@ Linguistic models deal with statements as they are used to express meanings. Whi
 
 ---
 
-### [Large Concept Models: Language Modeling in a Sentence Representation Space](https://ai.meta.com/research/publications/large-concept-models-language-modeling-in-a-sentence-representation-space/) | [arXiv](https://arxiv.org/abs/2412.08821)
+### Large Concept Models: Language Modeling in a Sentence Representation Space | [Meta](https://ai.meta.com/research/publications/large-concept-models-language-modeling-in-a-sentence-representation-space/) | [arXiv](https://arxiv.org/abs/2412.08821)
 
 This paper introduces a novel architectur called the Large Concept Model (LCM), which operates at a higher-level semantic representation, termed "concepts", rather than the traditional token-level processing used by LLMs. Concepts are language- and modality-agnostic and represent broader ideas or actions.
 
@@ -48,7 +48,7 @@ Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, an
 
 #### Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories | [arXiv](https://arxiv.org/abs/2606.03979)
 
-#### [Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)
+#### Harness engineering: leveraging Codex in an agent-first world | [OpenAI](https://openai.com/index/harness-engineering/)
 
 ---
 
