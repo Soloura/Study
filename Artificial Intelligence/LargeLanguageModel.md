@@ -46,6 +46,10 @@ As a proof of feasibility, the study assumes that concepts correspond to sentenc
 
 Experiments were conducted with 1.6B parameter models trained on 1.3T tokens, and later scaled to 7B parameters with 7.7T tokens. The model was tested on summarization and summary expansion tasks, showing strong zero-shot generalization across multiple languages, outperforming existing LLMs of the same size. The training code is freely available.
 
+#### Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories | [arXiv](https://arxiv.org/abs/2606.03979)
+
+#### [Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)
+
 ---
 
 ## I.i. Model
@@ -495,6 +499,8 @@ Move from a single task to a project spanning repositories without losing contex
 - Llama, https://dev.meta.ai/llama, 2026-12-24-Thu.
 - Google Antigravity, https://antigravity.google/, 2026-12-24-Thu.
 - GitHub Copilot, https://github.com/features/copilot, 2026-12-24-Thu.
+- Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories arXiv, https://arxiv.org/abs/2606.03979, 2026-12-28-Mon.
+- Harness engineering: leveraging Codex in an agent-first world OpenAI, https://openai.com/index/harness-engineering/, 2026-12-28-Mon.
 
 <!--
 Gemma 4 로컬 구동 가이드 및 LM Studio 모델 저장소 (2025-12-10)
